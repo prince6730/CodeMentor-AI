@@ -1,0 +1,216 @@
+[
+  {
+    "title": "Find the Maximum Number",
+    "difficulty": "Easy",
+    "topic": "Lists",
+    "description": "Write a function find_max(numbers) that returns the largest number in a list. Assume the list is not empty.",
+    "function_name": "find_max",
+    "example": "find_max([10, 20, 5, 30])  # 30",
+    "starter_code": "def find_max(numbers):\n    # Write your code here\n    pass",
+    "test_cases": [
+      {
+        "name": "Positive numbers",
+        "args": [
+          [
+            10, 20, 5, 30
+          ]
+        ],
+        "expected": 30
+      },
+      {
+        "name": "Negative numbers",
+        "args": [
+          [
+            -8,-2,-15
+          ]
+        ],
+        "expected": -2
+      },
+      {
+        "name": "Single item",
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 7
+      },
+      {
+        "name": "Repeated maximum",
+        "args": [
+          [
+            4, 9, 9, 2
+          ]
+        ],
+        "expected": 9
+      }
+    ]
+  },
+  {
+    "title": "Check Even or Odd",
+    "difficulty": "Easy",
+    "topic": "Conditionals",
+    "description": "Write a function is_even(number) that returns True if the number is even, otherwise False.",
+    "function_name": "is_even",
+    "example": "is_even(8)  # True",
+    "starter_code": "def is_even(number):\n    # Write your code here\n    pass",
+    "test_cases": [
+      {
+        "name": "Even number",
+        "args": [ 8 ],
+        "expected": true
+      },
+      {
+        "name": "Odd number",
+        "args": [
+          7
+        ],
+        "expected": false
+      },
+      {
+        "name": "Zero",
+        "args": [
+          0
+        ],
+        "expected": true
+      },
+      {
+        "name": "Negative even number",
+        "args": [
+          -4
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "title": "Reverse a String",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "description": "Write a function reverse_string(text) that returns the string in reverse order.",
+    "function_name": "reverse_string",
+    "example": "reverse_string('hello')  # 'olleh'",
+    "starter_code": "def reverse_string(text):\n    # Write your code here\n    pass",
+    "test_cases": [
+      {
+        "name": "Normal word",
+        "args": [
+          "hello"
+        ],
+        "expected": "olleh"
+      },
+      {
+        "name": "One character",
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      },
+      {
+        "name": "Empty string",
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "name": "Sentence",
+        "args": [
+          "good day"
+        ],
+        "expected": "yad doog"
+      }
+    ]
+  },
+  {
+    "title": "Count Vowels",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "description": "Write a function count_vowels(text) that returns the number of vowels (a, e, i, o, u). Treat uppercase and lowercase vowels equally.",
+    "function_name": "count_vowels",
+    "example": "count_vowels('Education')  # 5",
+    "starter_code": "def count_vowels(text):\n    # Write your code here\n    pass",
+    "test_cases": [
+      {
+        "name": "Mixed-case word",
+        "args": [
+          "Education"
+        ],
+        "expected": 5
+      },
+      {
+        "name": "No vowels",
+        "args": [
+          "rhythm"
+        ],
+        "expected": 0
+      },
+      {
+        "name": "All vowels",
+        "args": [
+          "AEIOU"
+        ],
+        "expected": 5
+      },
+      {
+        "name": "Empty string",
+        "args": [
+          ""
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "title": "Sum of List",
+    "difficulty": "Easy",
+    "topic": "Lists",
+    "description": "Write a function list_sum(numbers) that returns the sum of all numbers in a list.",
+    "function_name": "list_sum",
+    "example": "list_sum([1, 2, 3, 4])  # 10",
+    "starter_code": "def list_sum(numbers):\n    # Write your code here\n    pass",
+    "test_cases": [
+      {
+        "name": "Positive numbers",
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": 10
+      },
+      {
+        "name": "Negative numbers",
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "name": "Empty list",
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "name": "Mixed numbers",
+        "args": [
+          [
+            10,
+            -5,
+            2
+          ]
+        ],
+        "expected": 7
+      }
+    ]
+  }
+]
